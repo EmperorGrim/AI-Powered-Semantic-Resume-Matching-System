@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+nltk
+streamlit
+PyPDF2
+pdfplumber
+python-docx
+matplotlib
+seaborn
+tqdm
+wordcloud
+openpyxl

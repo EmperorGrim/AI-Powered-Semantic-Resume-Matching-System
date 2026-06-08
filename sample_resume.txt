@@ -1,0 +1,11 @@
+Roshan Raju
+
+Skills:
+Python, Machine Learning, NLP, TensorFlow, Scikit-learn, SQL
+
+Projects:
+AI Resume Screening System
+Movie Recommendation System
+
+Experience:
+Built machine learning models using NLP and semantic similarity.
